@@ -7,7 +7,7 @@
 
 ## 📌 Project Overview
 
-This project is a **complete, end-to-end data analytics case study** on ride-booking data from **Ola Cabs, Bengaluru**. It covers the full analytics pipeline — from raw CSV ingestion and SQL analysis to Excel reporting and an interactive Power BI dashboard — simulating real-world business intelligence workflows used by ride-sharing companies.
+This project is a **complete, end-to-end data analytics case study** on ride-booking data from **Ola Cabs, Bengaluru**. It covers the full analytics pipeline  from raw CSV ingestion and SQL analysis to Excel reporting and an interactive Power BI dashboard  simulating real-world business intelligence workflows used by ride-sharing companies.
 
 The dataset contains **49,999 records** spanning one month (January 2024), with fields covering booking status, vehicle type, revenue, ride distance, driver/customer ratings, cancellation reasons, and payment methods.
 
